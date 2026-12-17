@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002F[[...path]]","\u002Fdata\u002Fcategory\u002F[category]\u002Fdata.json","\u002Fdata\u002Fentry\u002F[category]\u002F[slug]\u002Fdata.json","\u002Ficons\u002F[name]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
