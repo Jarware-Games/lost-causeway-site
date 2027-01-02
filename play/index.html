@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<!-- The page a web export of the game runs in: Godot's own (godot.html of its web template), with a card that says what the
+player waits for, and the game's shaders built while the game downloads. A browser builds a shader the game asks for one at
+a time, with the page standing still: half a minute of them on Windows. Asked for all at once from a context of the page's
+own they are built side by side, with the page alive, and the browser then has each one ready when the game asks for the
+same text. The list of them is recorded from the build by tools/web_shaders.py and lies beside this page; without it, or in
+a browser that shares nothing between two contexts, the game starts as Godot's page starts it. On the game's site the large
+files lie on another server, and MOVED says where. On a phone held upright the page lays the game on its side. -->
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<title>Lost Causeway</title>
+		<style>
+@font-face {
+	font-family: Lettering;
+	src: url(lettering.ttf);
+}
+
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body {
+	color: white;
+	background-color: black;
+	overflow: hidden;
+	touch-action: none;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status, #status-splash {
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#status, #status-splash {
+	top: 0;
+	bottom: 0;
+}
+
+#status {
+	background-color: #090b12;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+}
+
+/* On a phone held upright the game lies on its side, its top along the phone's right edge (the script "turning"). It is
+moved by the same transform, as the engine writes the canvas's own place on it */
+.turned #canvas, .turned #status {
+	transform: translateX(100vw) rotate(90deg);
+	transform-origin: 0 0;
+}
+
+.turned #status {
+	right: auto;
+	bottom: auto;
+	width: 100vh;
+	width: 100dvh;
+	height: 100vw;
+}
+
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+
+#status-card {
+	position: relative;
+	z-index: 1;
+	width: min(34rem, 84%);
+	color: #c79e4d;
+	font: 1rem/1.5 Lettering, monospace;
+	text-align: center;
+}
+
+#status-name {
+	font-size: 3rem;
+	line-height: 1.1;
+	text-transform: uppercase;
+	text-shadow: 0 0.375rem #1c160b;
+}
+
+#status-doing {
+	min-height: 1.5rem;
+}
+
+#status-why {
+	color: #a89a80;
+}
+
+#status-splash.show-image--false {
+	display: none;
+}
+
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+#status-splash.use-filter--false {
+	image-rendering: pixelated;
+}
+
+#status-notice {
+	display: none;
+}
+
+#status-progress {
+	appearance: none;
+	display: block;
+	box-sizing: border-box;
+	width: 100%;
+	height: 1rem;
+	margin: 2rem 0 1rem;
+	padding: 2px;
+	border: 2px solid #c79e4d;
+	background: #090b12;
+}
+
+#status-progress::-webkit-progress-bar {
+	background: #090b12;
+}
+
+#status-progress::-webkit-progress-value {
+	background: #c79e4d;
+}
+
+#status-progress::-moz-progress-bar {
+	background: #c79e4d;
+}
+
+#status-notice {
+	background-color: #5b3943;
+	border-radius: 0.5rem;
+	border: 1px solid #9b3943;
+	color: #e0e0e0;
+	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
+	line-height: 1.3;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="LostCausewayDemo.icon.png" />
+<link rel="apple-touch-icon" href="LostCausewayDemo.apple-touch-icon.png"/>
+
+	</head>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support the canvas tag.
+		</canvas>
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="status">
+			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="LostCausewayDemo.png" alt="">
+			<div id="status-card">
+				<div id="status-name">Lost Causeway</div>
+				<progress id="status-progress"></progress>
+				<div id="status-doing">Loading</div>
+				<div id="status-why">The first visit takes longest. Your browser builds the game's graphics for your computer, then keeps them.</div>
+			</div>
+			<div id="status-notice"></div>
+		</div>
+
+		<script id="turning">
+// The game is played sideways, and its app turns a phone to it. A page cannot, so on a phone held upright, or kept from
+// turning by its own settings, it lays the game on its side instead, over the whole screen. The engine reads how large the
+// window is and where a finger is from the page, so those are told as the turned game has them. A screen 600 pixels wide is
+// a tablet's (PHONE_BELOW_DP in screen_fit.gd), and is left as it is held, as Android leaves the app there
+const UPRIGHT = window.matchMedia('(pointer: coarse) and (orientation: portrait) and (max-width: 599px)');
+const isTurned = () => UPRIGHT.matches && !document.fullscreenElement;
+
+// Swaps what these two properties of the page tell while the game is turned: the first tells the second's number, and the
+// second what turned makes of the first's. Gives the first's own reader back
+function swapReads(owner, first, second, turned) {
+	const [x, y] = [first, second].map((name) => Object.getOwnPropertyDescriptor(owner, name).get);
+	const tell = (name, get) => Object.defineProperty(owner, name, { configurable: true, enumerable: true, get });
+	tell(first, function () {
+		return (isTurned() ? y : x).call(this);
+	});
+	tell(second, function () {
+		return isTurned() ? turned(x.call(this)) : y.call(this);
+	});
+	return x;
+}
+
+// Only a phone or a tablet is pointed at with a finger: a computer's page is left as the browser made it
+if (window.matchMedia('(pointer: coarse)').matches) {
+	const width = swapReads(window, 'innerWidth', 'innerHeight', (x) => x);
+	for (const pointed of [window.Touch, window.MouseEvent].filter(Boolean)) {
+		swapReads(pointed.prototype, 'clientX', 'clientY', (x) => width.call(window) - x);
+	}
+	swapReads(window.MouseEvent.prototype, 'movementX', 'movementY', (x) => -x);
+	const canvas = document.getElementById('canvas');
+	const place = canvas.getBoundingClientRect.bind(canvas);
+	canvas.getBoundingClientRect = () => (isTurned() ? new DOMRect(0, 0, window.innerWidth, window.innerHeight) : place());
+	const turn = () => document.documentElement.classList.toggle('turned', isTurned());
+	UPRIGHT.addEventListener('change', turn);
+	// Full screen a page may turn the phone itself, where the browser lets it, and nothing full screen can be laid on its side
+	document.addEventListener('fullscreenchange', () => {
+		turn();
+		if (document.fullscreenElement) {
+			window.screen.orientation?.lock?.('landscape')?.catch(() => {});
+		}
+	});
+	turn();
+}
+		</script>
+		<script src="LostCausewayDemo.js"></script>
+		<script>
+// Where a file is that does not lie beside this page, by its name: none do elsewhere until release.py moves the large ones
+// to the site's file server and writes their addresses here
+const MOVED = {"LostCausewayDemo.pck": "https://lost-causeway-files.jarwaregames.workers.dev/demo/dadb09ae20103c75/LostCausewayDemo.pck", "LostCausewayDemo.shaders.json": "https://lost-causeway-files.jarwaregames.workers.dev/demo/390a256e0d1d59f9/LostCausewayDemo.shaders.json", "LostCausewayDemo.wasm": "https://lost-causeway-files.jarwaregames.workers.dev/demo/7d87f436d3de5cf4/LostCausewayDemo.wasm"};
+const fetchHere = window.fetch.bind(window);
+// A browser keeps no file as large as the game's data by itself and would download it at every visit, so the page keeps
+// these files, under their addresses, and drops those of an older build. Where it may keep nothing they are fetched each time
+window.fetch = async (file, ...how) => {
+	const there = MOVED[file];
+	if (!there) {
+		return fetchHere(file, ...how);
+	}
+	const store = await window.caches?.open('game').catch(() => null);
+	const kept = await store?.match(there).catch(() => null);
+	if (kept) {
+		return kept;
+	}
+	const answer = await fetchHere(there, ...how);
+	if (store && answer.ok) {
+		store.put(there, answer.clone()).then(() => store.keys()).then((all) => all
+			.filter(({ url }) => !Object.values(MOVED).includes(url))
+			.forEach((old) => store.delete(old))).catch(() => {});
+	}
+	return answer;
+};
+
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"LostCausewayDemo","experimentalVK":false,"fileSizes":{"LostCausewayDemo.pck":48676504,"LostCausewayDemo.wasm":29851555},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+// how much of the bar the shaders take, and how long the game waits for them at most, in milliseconds
+const SHADERS_SHARE = 0.5;
+const SHADERS_LIMIT = 120000;
+
+// Builds the programs of the list beside this page at once, in a context of the page's own, and tells how much of them is
+// done: those the game builds as it starts, then, once it is up, those its fights build, while the player is in the menu.
+// It gives up in a browser that cannot build them aside, or that would not hand them to the game's context.
+async function buildShaders(told) {
+	const shares = (navigator.userAgentData?.brands ?? []).some(({ brand }) => brand === 'Chromium');
+	const gl = shares && document.createElement('canvas').getContext('webgl2');
+	const aside = gl && gl.getExtension('KHR_parallel_shader_compile');
+	const answer = aside && await fetch(GODOT_CONFIG.executable + '.shaders.json');
+	if (!answer || !answer.ok) {
+		return () => {};
+	}
+	const { sources, programs, later, extensions } = await answer.json();
+	// A browser takes a shader built with other extensions on for another shader, so they are the engine's own
+	extensions.forEach((name) => gl.getExtension(name));
+	const build = ([vertex, fragment, varyings]) => {
+		const program = gl.createProgram();
+		for (const [kind, source] of [[gl.VERTEX_SHADER, vertex], [gl.FRAGMENT_SHADER, fragment]]) {
+			const shader = gl.createShader(kind);
+			gl.shaderSource(shader, sources[source]);
+			gl.compileShader(shader);
+			gl.attachShader(program, shader);
+		}
+		if (varyings.length > 0) {
+			gl.transformFeedbackVaryings(program, varyings, gl.INTERLEAVED_ATTRIBS);
+		}
+		gl.linkProgram(program);
+		return program;
+	};
+	const finish = async (list, tell) => {
+		let waiting = list.map(build);
+		const until = performance.now() + SHADERS_LIMIT;
+		while (waiting.length > 0 && performance.now() < until) {
+			waiting = waiting.filter((program) => !gl.getProgramParameter(program, aside.COMPLETION_STATUS_KHR));
+			tell(1 - waiting.length / list.length);
+			await new Promise((resolve) => {
+				setTimeout(resolve, 50);
+			});
+		}
+	};
+	await finish(programs, told);
+	return () => finish(later, () => {}).finally(() => gl.getExtension('WEBGL_lose_context')?.loseContext());
+}
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+	const statusCard = document.getElementById('status-card');
+	const statusDoing = document.getElementById('status-doing');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		statusCard.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		if (err instanceof Error) {
+			setStatusNotice(err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
+			let serviceWorkerRegistrationPromise;
+			try {
+				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+			} catch (err) {
+				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+			}
+			// There's a chance that installing the service worker would fix the issue
+			Promise.race([
+				serviceWorkerRegistrationPromise.then((registration) => {
+					if (registration != null) {
+						return Promise.reject(new Error('Service worker already exists.'));
+					}
+					return registration;
+				}).then(() => engine.installServiceWorker()),
+				// For some reason, `getRegistration()` can stall
+				new Promise((resolve) => {
+					setTimeout(() => resolve(), 2000);
+				}),
+			]).then(() => {
+				// Reload if there was no error.
+				window.location.reload();
+			}).catch((err) => {
+				console.error('Error while registering service worker:', err);
+			});
+		} else {
+			// Display the message as usual
+			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		}
+	} else {
+		setStatusMode('progress');
+		let downloaded = 0;
+		let built = 0;
+		const showProgress = () => {
+			statusProgress.value = downloaded * (1 - SHADERS_SHARE) + built * SHADERS_SHARE;
+			statusDoing.textContent = downloaded < 1 ? 'Loading' : 'Building the graphics';
+		};
+		const shaders = buildShaders((share) => {
+			built = share;
+			showProgress();
+		}).catch((err) => {
+			console.warn('The shaders are left to the game:', err);
+			return () => {};
+		});
+		// The engine starts itself once it is downloaded: it waits here for the shaders too
+		const start = engine.start;
+		engine.start = async function (...given) {
+			downloaded = 1;
+			showProgress();
+			const buildLater = await shaders;
+			built = 1;
+			statusProgress.value = 1;
+			statusDoing.textContent = 'Starting';
+			// The words are drawn before the start, which holds the page
+			await new Promise((resolve) => {
+				setTimeout(resolve, 50);
+			});
+			await start.apply(engine, given);
+			buildLater();
+		};
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					downloaded = Math.min(current / total, 1);
+					showProgress();
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, (err) => {
+			if (downloaded === 1) {
+				displayFailureNotice(err);
+				return;
+			}
+			console.error(err);
+			displayFailureNotice(`The game could not be downloaded. Please try again later.${Object.keys(MOVED).length > 0 ? '\nYou can also download the demo from LostCauseway.com.' : ''}`);
+		});
+	}
+}());
+		</script>
+	</body>
+</html>
+

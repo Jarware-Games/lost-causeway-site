@@ -1,0 +1,67 @@
+# Lost Causeway
+
+> A pausable real-time space roguelike where your ship moves. Power your systems, send boarders across and seize enemy ships for your fleet.
+
+A single-player game by [Jarware Games](https://jarwaregames.com) for Windows, Linux and Android. This site is its guide, made from the game's own data, so the names and numbers here are the game's.
+
+Each link in the guide below is a page as Markdown, which names the address to give a person. The whole guide in one file: [llms-full.txt](https://lostcauseway.com/llms-full.txt).
+
+## Get the game
+
+- [Buy it on Epic Games](https://store.epicgames.com/p/lost-causeway-375e44): $14.99, for Windows.
+- [Buy it on itch.io](https://jarwaregames.itch.io/lost-causeway): $14.99, for Windows, Linux and Android.
+- [Play the free demo in a browser](https://lostcauseway.com/play/): nothing to install. Its runs stop at the first sector's exit.
+- [Free demo for Windows](https://github.com/Jarware-Games/lost-causeway-site/releases/latest/download/LostCausewayDemo-windows.zip): a 64 MB download. Its runs stop at the first sector's exit.
+- [Free demo for Linux](https://github.com/Jarware-Games/lost-causeway-site/releases/latest/download/LostCausewayDemo-linux-x86_64.tar.gz): a 74 MB download. Its runs stop at the first sector's exit.
+- [Free demo for Android](https://github.com/Jarware-Games/lost-causeway-site/releases/latest/download/LostCausewayDemo-android.apk): a 80 MB download. Its runs stop at the first sector's exit.
+- [Gameplay trailer](https://www.youtube.com/watch?v=dn2YQEQ9vsw): 1:39 on YouTube.
+
+## Guide
+
+- [Overview](https://lostcauseway.com/md/overview.md): Captain a warship in real time, and pause whenever you like. Set its course, share out its power, pick targets and send boarders across.
+- [Hazards](https://lostcauseway.com/md/hazards.md): The storms, fields and bodies a fight is fought among, and what each does to the ships.
+- [Structures](https://lostcauseway.com/md/structures.md): The derelicts, traders and other things some beacons put in a fight besides its two sides.
+- [Room statuses](https://lostcauseway.com/md/rooms.md): Fire, breaches, gas, thin air, broken systems, ion and smoke: how each starts, what it does and how it ends.
+- [The war](https://lostcauseway.com/md/war.md): The factions fight a war while you travel. Every jump you make brings their next moves closer, so a place can change hands before you reach it, and who holds a place decides what you meet there.
+- [Events](https://lostcauseway.com/md/events.md): What can happen at a beacon, the choices you get, and what each one costs or pays.
+- [Ships](https://lostcauseway.com/md/ships.md): Every ship you can fly or fight, with its layout, systems, weapons and crew.
+- [Modules](https://lostcauseway.com/md/modules.md): Passive parts for your ship. They need no power, crew or room. Stores sell them, and fights and events give them.
+- [Systems](https://lostcauseway.com/md/systems.md): What a ship runs on. Powered systems take bars from the reactor; subsystems need none.
+- [Armaments](https://lostcauseway.com/md/armaments.md): The weapons a ship mounts, by family. Press a card to turn it over and read its figures in full.
+- [Projectiles](https://lostcauseway.com/md/projectiles.md): What a weapon fires: how fast it flies, whether it steers and what stops it.
+- [Drones](https://lostcauseway.com/md/drones.md): What a Drone bay deploys, one drone part a time. An inside drone walks your ship like crew; an outside drone orbits it beyond the shields.
+- [Crew types](https://lostcauseway.com/md/crew.md): Every kind of crew member. A store hires out the crew of the faction holding the sector first.
+- [Traits](https://lostcauseway.com/md/traits.md): What a crew type is born with.
+- [Items and abilities](https://lostcauseway.com/md/items.md): What crew carry in their slots, and the abilities they have of their own.
+- [Status effects](https://lostcauseway.com/md/statuses.md): Effects that stay on a crew member for a while. Each shows as a mark on their crew card.
+- [Factions](https://lostcauseway.com/md/factions.md): The powers you meet. Some hold sectors and fight the war; others turn up anywhere.
+- [Stores](https://lostcauseway.com/md/stores.md): The traders who keep the stores. Which one you meet depends on who holds the sector.
+- [Encounters](https://lostcauseway.com/md/encounters.md): Every fight you can meet, by the sector it first turns up in.
+- [Difficulty](https://lostcauseway.com/md/difficulty.md): How hard a run is, and how much Renown it earns.
+- [Feats](https://lostcauseway.com/md/feats.md): Deeds the game remembers from run to run. Many open a ship or a layout in the hangar, with no Renown spent.
+
+## News and plans
+
+- [Version 0.2: ten weapons, twelve spells and new hulls](https://lostcauseway.com/md/news/version-0-2.md): Version 0.2 of Lost Causeway is out for Windows, Linux and Android. If you own the game, the new build is in your downloads, and a run you have under way…
+- [Announcing Lost Causeway](https://lostcauseway.com/md/news/announcing-lost-causeway.md): Captain a warship in Lost Causeway. Give orders, route power and send boarders across, in real time with pause.
+- [Roadmap](https://lostcauseway.com/md/roadmap.md): What is being worked on now in Lost Causeway, what each pass makes better, and what may come in the long term.
+- [Mods](https://lostcauseway.com/md/mods.md): How to make and install mods for Lost Causeway: ships, crew, items and more as folders of data, with an example to download.
+- [Press kit](https://lostcauseway.com/md/press.md): The Lost Causeway press kit: fact sheet, descriptions, screenshots, key art and logos in one download, and who to write to for a review copy.
+
+## Community
+
+- [Discord](https://discord.gg/CU6jWcsngJ): Join the Lost Causeway Discord.
+- [Reddit](https://www.reddit.com/r/LostCauseway): Join r/LostCauseway on Reddit.
+- [YouTube](https://www.youtube.com/@jarwaregames): Jarware Games on YouTube.
+- [Instagram](https://www.instagram.com/jarwaregames): Jarware Games on Instagram.
+- [TikTok](https://www.tiktok.com/@jarwaregames): Jarware Games on TikTok.
+- [Bluesky](https://bsky.app/profile/jarwaregames.com): Jarware Games on Bluesky.
+- [Mastodon](https://mastodon.social/@JarwareGames): Jarware Games on Mastodon.
+- [X](https://x.com/jarwaregames): Jarware Games on X.
+- [Twitch](https://www.twitch.tv/jarwaregames): Jarware Games on Twitch.
+- [Facebook](https://www.facebook.com/people/Lost-Causeway/61597378701036/): Lost Causeway on Facebook.
+
+## Optional
+
+- [Privacy](https://lostcauseway.com/md/privacy.md): What this site and the game Lost Causeway collect, why, how long it is kept, and what you can do about it.
+- [Backgrounds](https://lostcauseway.com/md/backgrounds.md): The skies, regions and landmarks drawn behind a ship's layout.

@@ -1,0 +1,4 @@
+:HL["/fonts/monogram_bold.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"path","t":"oc","k":"encounters/powder_trap","s":["data","icons","llms-full.txt","llms.txt","logos","md"]},"h":64,"c":"$Q2"}]]
+0:{"b":"-m1IL3xl4v3VsfGXTxthT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

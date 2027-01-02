@@ -1,0 +1,2 @@
+<!-- A globe, for the button that plays the demo in the browser, white for the front page to tint -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2.6 8.6h18.8M2.6 15.4h18.8"/></svg>

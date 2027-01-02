@@ -1,0 +1,241 @@
+# Items and abilities
+
+> What crew carry in their slots, and the abilities they have of their own.
+
+Page: https://lostcauseway.com/items/
+
+## Weapon
+
+- [Ambush knife](https://lostcauseway.com/items/#ambush_knife): A little damage, and 8 more DPS in the first 4 seconds of each crew fight. Slot: Weapon. Does: +1 DPS, +8 DPS in a fight's first 4 s. Price: 18 scrap.
+- [Assault rifle](https://lostcauseway.com/items/#assault_rifle): Adds damage anywhere, more in large rooms. Slot: Weapon. Does: +1 DPS, +1 DPS in large rooms. Price: 8 scrap.
+- [Belaying pin](https://lostcauseway.com/items/#belaying_pin): A heavy pin from the rigging rack. Slot: Weapon. Does: +2 DPS, +2 DPS on its own ship. Price: 12 scrap.
+- [Boarding pike](https://lostcauseway.com/items/#boarding_pike): Adds damage anywhere, more aboard an enemy ship. Slot: Weapon. Does: +2 DPS, +2 DPS on an enemy ship. Price: 12 scrap.
+- [Bounty knife](https://lostcauseway.com/items/#bounty_knife): Kills earn scrap. Slot: Weapon. Does: +1 DPS. Price: 15 scrap.
+- [Bulkhead hammer](https://lostcauseway.com/items/#bulkhead_hammer): A little damage, and more for each point of hull its holder's own ship has lost in the fight. Slot: Weapon. Does: +1 DPS, +2 DPS per hull point its ship has lost. Price: 25 scrap.
+- [Combat knife](https://lostcauseway.com/items/#combat_knife): Adds a little damage. Slot: Weapon. Does: +1 DPS. Price: 3 scrap.
+- [Cutlass](https://lostcauseway.com/items/#cutlass): Adds damage in every room. Slot: Weapon. Does: +2 DPS. Price: 10 scrap.
+- [Duelling sabre](https://lostcauseway.com/items/#duelling_sabre): A little damage, and a lot more against a lone enemy. Slot: Weapon. Does: +1 DPS, +3 DPS against a lone foe. Price: 20 scrap.
+- [Ember axe](https://lostcauseway.com/items/#ember_axe): Strong in fire. Kills start fires. Slot: Weapon. Does: +1 DPS, +3 DPS in a burning room. Price: 22 scrap.
+- [Field welder](https://lostcauseway.com/items/#field_welder): Faster repairs. Slot: Weapon. Does: +50% repair speed. Price: 30 scrap.
+- [Flail](https://lostcauseway.com/items/#flail): A little damage, and more for each enemy in the room past the first. Slot: Weapon. Does: +1 DPS, +2 DPS per foe past the first. Price: 20 scrap.
+- [Flechette carbine](https://lostcauseway.com/items/#flechette_carbine): Adds damage anywhere, more in small rooms, where its spread cannot miss. Slot: Weapon. Does: +2 DPS, +2 DPS in small rooms. Price: 12 scrap.
+- [Fouled knife](https://lostcauseway.com/items/#fouled_knife): Adds a little damage. Slot: Weapon. Does: +1 DPS. Price: 12 scrap.
+- [Fume hook](https://lostcauseway.com/items/#fume_hook): Extra damage. Kills let out gas. Slot: Weapon. Does: +2 DPS. Price: 18 scrap.
+- [Grenade gun](https://lostcauseway.com/items/#grenade_gun): Extra damage and a grenade every 30 s. Slot: Weapon. Does: +2 DPS. Grants: Grenade gun. Price: 30 scrap.
+- [Hobble pike](https://lostcauseway.com/items/#hobble_pike): Adds damage. Slot: Weapon. Does: +2 DPS. Price: 15 scrap.
+- [Line pike](https://lostcauseway.com/items/#line_pike): A little damage, and more for each friend fighting in the room beside its holder. Slot: Weapon. Does: +1 DPS, +2 DPS per friend fighting beside. Price: 20 scrap.
+- [Marlinspike](https://lostcauseway.com/items/#marlinspike): A little damage, and faster repairs and sabotage. Slot: Weapon. Does: +1 DPS, +30% repair speed, +30% sabotage speed. Price: 20 scrap.
+- [Notched cutlass](https://lostcauseway.com/items/#notched_cutlass): A little damage, and more for each kill its holder makes in the fight. Slot: Weapon. Does: +1 DPS, +1 DPS per kill. Price: 20 scrap.
+- [Overdrive cell](https://lostcauseway.com/items/#overdrive_cell): Adds a lot of damage but costs the holder health while they fight. Slot: Weapon. Does: +4 DPS, +1 health lost each second of a crew fight. Price: 30 scrap.
+- [Powder mace](https://lostcauseway.com/items/#powder_mace): Extra damage. Kills blast the room. Slot: Weapon. Does: +2 DPS. Price: 24 scrap.
+- [Shock lance](https://lostcauseway.com/items/#shock_lance): Extra damage and a shock every 30 s. Slot: Weapon. Does: +2 DPS. Grants: Shock lance. Price: 35 scrap.
+- [Shock maul](https://lostcauseway.com/items/#shock_maul): Heavy damage. Kills stun the room. Slot: Weapon. Does: +3 DPS, -10% move speed. Price: 25 scrap.
+- [Spanner](https://lostcauseway.com/items/#spanner): Slightly faster repairs. Slot: Weapon. Does: +25% repair speed. Price: 20 scrap.
+- [Surgeon's saw](https://lostcauseway.com/items/#surgeons_saw): Kills heal its holder. Slot: Weapon. Does: +2 DPS. Price: 22 scrap.
+- [Vacuum knife](https://lostcauseway.com/items/#vacuum_knife): A little damage, and a lot more where the air is thin. Slot: Weapon. Does: +1 DPS, +3 DPS where the air is below 50%. Price: 18 scrap.
+- [Widow's spear](https://lostcauseway.com/items/#widows_spear): Extra damage. Kills curse the room. Slot: Weapon. Does: +2 DPS. Price: 22 scrap.
+
+## Armor
+
+- [Adrenal harness](https://lostcauseway.com/items/#adrenal_harness): More health, and once its wearer is badly hurt they hit harder and move faster. Slot: Armour. Does: +10 health, +3 DPS below 50% HP, +30% move speed below 50% HP. Price: 13 scrap.
+- [Aegis plate](https://lostcauseway.com/items/#aegis_plate): Heavy armour: more health, slower wearer. Slot: Armour. Does: +30 health, -15% move speed. Price: 18 scrap.
+- [Ballast suit](https://lostcauseway.com/items/#ballast_suit): A great deal more health, but a slow wearer, and no teleport moves them, not even their own. Slot: Armour. Does: +40 health, -30% move speed, immune to teleports. Price: 15 scrap.
+- [Ballistic shield](https://lostcauseway.com/items/#ballistic_shield): Cuts damage taken from each enemy crew member. Slot: Armour. Does: +1 damage cut. Price: 18 scrap.
+- [Barbed coat](https://lostcauseway.com/items/#barbed_coat): A little more health, and every enemy who strikes its wearer in a crew fight is cut by the barbs. Slot: Armour. Does: +5 health, +1 damage back to each attacker a second. Price: 10 scrap.
+- [Boarding shield](https://lostcauseway.com/items/#boarding_shield): Cuts the damage taken landing from an assault sled. Slot: Armour. Does: -6 crossing damage. Price: 15 scrap.
+- [Boarding suit](https://lostcauseway.com/items/#boarding_suit): Adds health while aboard the enemy ship. Slot: Armour. Does: +10 health aboard an enemy ship. Price: 13 scrap.
+- [Duraplate](https://lostcauseway.com/items/#duraplate): Adds health without slowing the wearer. Slot: Armour. Does: +15 health. Price: 15 scrap.
+- [Fire suit](https://lostcauseway.com/items/#fire_suit): Immune to fire. Slot: Armour. Price: 13 scrap.
+- [Flak vest](https://lostcauseway.com/items/#flak_vest): Adds health and cuts the harm of each shot that lands in the wearer's room. Slot: Armour. Does: +10 health, +2 harm cut from each shot landing in the room. Price: 10 scrap.
+- [Grav harness](https://lostcauseway.com/items/#grav_harness): Moves faster between rooms. Slot: Armour. Does: +25% move speed. Price: 15 scrap.
+- [Hazard coat](https://lostcauseway.com/items/#hazard_coat): More health, and it shields its wearer from half of the harm of fire, bad air and poison. Slot: Armour. Does: +10 health, +50% fire resistance, +50% suffocation resistance, +50% poison resistance. Price: 15 scrap.
+- [Mending vest](https://lostcauseway.com/items/#mending_vest): More health, and it slowly mends its wearer whenever they are not in a crew fight. Slot: Armour. Does: +10 health, +0.25 health mended a second out of a crew fight. Price: 15 scrap.
+- [Null cloak](https://lostcauseway.com/items/#null_cloak): A little more health, and enemy spells pass its wearer by. Slot: Armour. Does: +5 health, immune to enemy spells. Price: 18 scrap.
+- [Padded jacket](https://lostcauseway.com/items/#padded_jacket): Adds a little health and resists fire. Slot: Armour. Does: +5 health, +25% fire resistance. Price: 8 scrap.
+- [Phase shroud](https://lostcauseway.com/items/#phase_shroud): Extra health and a brief cloak. Slot: Armour. Does: +15 health. Grants: Phase cloak. Price: 23 scrap.
+- [Powder vest](https://lostcauseway.com/items/#powder_vest): Extra health. Explodes on death. Slot: Armour. Does: +20 health. Price: 10 scrap.
+- [Pressure suit](https://lostcauseway.com/items/#pressure_suit): Immune to suffocation: works in rooms with no air. Slot: Armour. Price: 13 scrap.
+- [Reactive plate](https://lostcauseway.com/items/#reactive_plate): More health, and it soaks up the first harm its wearer takes in each fight. Slot: Armour. Does: +10 health, +10 harm blocked each fight. Price: 15 scrap.
+- [Rebreather](https://lostcauseway.com/items/#rebreather): Resists suffocation. Slot: Armour. Does: +50% suffocation resistance. Price: 10 scrap.
+- [Recall tether](https://lostcauseway.com/items/#recall_tether): Carries a badly hurt wearer home. Slot: Armour. Grants: Recall tether. Price: 20 scrap.
+- [Riot vest](https://lostcauseway.com/items/#riot_vest): Cuts damage taken from each enemy crew member. Slot: Armour. Does: +2 damage cut. Price: 10 scrap.
+- [Signal dampener](https://lostcauseway.com/items/#signal_dampener): Gives stealth when crossing an enemy ship. Slot: Armour. Does: +1 stealth. Price: 20 scrap.
+- [Sled webbing](https://lostcauseway.com/items/#sled_webbing): Cuts the damage taken landing from an assault sled. Slot: Armour. Does: -3 crossing damage. Price: 8 scrap.
+- [Warden's plate](https://lostcauseway.com/items/#wardens_plate): A lot more health, and it cuts the damage of every blow its wearer takes on their own ship. Slot: Armour. Does: +20 health, +2 damage cut on its own ship. Price: 18 scrap.
+
+## Tool
+
+- [Breaching charge](https://lostcauseway.com/items/#breaching_charge): Breaches a room. Slot: Tool. Grants: Breaching charge. Uses: 2. Price: 5 scrap.
+- [Breakwater charge](https://lostcauseway.com/items/#breakwater_charge): Throws up solid cover in space. Slot: Tool. Grants: Breakwater. Uses: 2. Price: 23 scrap.
+- [Chaff cloud](https://lostcauseway.com/items/#chaff_cloud): Throws up a cloud that blocks sensors. Slot: Tool. Grants: Chaff cloud. Uses: 2. Price: 15 scrap.
+- [Cortex shunt](https://lostcauseway.com/items/#cortex_shunt): Hurts a room's enemy crew, slowly and at a cost in health. Slot: Tool. Does: -10 health. Grants: Cortex shunt. Price: 40 scrap.
+- [Counterfeit key](https://lostcauseway.com/items/#counterfeit_key): Boarders steal this fake instead of the Key. Slot: Tool. Uses: 1. Price: 10 scrap.
+- [Cutting torch](https://lostcauseway.com/items/#cutting_torch): Faster sabotage of enemy systems and doors. Slot: Tool. Does: +50% sabotage speed. Price: 13 scrap.
+- [Decoy emitter](https://lostcauseway.com/items/#decoy_emitter): Draws enemy defenders to a room. Slot: Tool. Grants: Decoy emitter. Uses: 1. Price: 10 scrap.
+- [Door seal](https://lostcauseway.com/items/#door_seal): Seals a room's doors. Slot: Tool. Grants: Door seal. Uses: 2. Price: 8 scrap.
+- [Extinguisher](https://lostcauseway.com/items/#extinguisher): Puts out fires. Slot: Tool. Grants: Extinguisher. Uses: 3. Price: 8 scrap.
+- [Extraction beacon](https://lostcauseway.com/items/#extraction_beacon): Carries its holder home. Slot: Tool. Grants: Extraction beacon. Uses: 1. Price: 10 scrap.
+- [Fire blanket](https://lostcauseway.com/items/#fire_blanket): Resists fire damage. Slot: Tool. Does: +50% fire resistance. Price: 8 scrap.
+- [Fuel siphon](https://lostcauseway.com/items/#fuel_siphon): Steals fuel from a close ship. Slot: Tool. Grants: Fuel siphon. Price: 18 scrap.
+- [Grapple line](https://lostcauseway.com/items/#grapple_line): Tethers an enemy ship. Slot: Tool. Grants: Grapple line. Uses: 2. Price: 18 scrap.
+- [Grav anchor](https://lostcauseway.com/items/#grav_anchor): Throws a knot of gravity into space. Slot: Tool. Grants: Grav anchor. Uses: 1. Price: 20 scrap.
+- [Harbour ledger](https://lostcauseway.com/items/#harbour_ledger): The portreeve's own ledger: every store price is cut while it is carried. Slot: Tool. Does: cuts store prices 10% each, to at most 15%. Price: 40 scrap.
+- [Hard bargain](https://lostcauseway.com/items/#hard_bargain): The company captain's own terms: crew cost less to hire while it is carried. Slot: Tool. Does: crew cost 25% less to hire. Price: 40 scrap.
+- [Haven pod](https://lostcauseway.com/items/#haven_pod): Throws up a small redoubt. Slot: Tool. Grants: Haven pod. Uses: 1. Price: 25 scrap.
+- [Incendiary flare](https://lostcauseway.com/items/#incendiary_flare): Sets a room on fire. Slot: Tool. Grants: Incendiary flare. Uses: 3. Price: 8 scrap.
+- [Ion flare](https://lostcauseway.com/items/#ion_flare): Raises a small ion storm. Slot: Tool. Grants: Ion flare. Uses: 1. Price: 23 scrap.
+- [Jammer buoy](https://lostcauseway.com/items/#jammer_buoy): Stops nearby enemies jumping. Slot: Tool. Grants: Jammer buoy. Uses: 1. Price: 20 scrap.
+- [Jump flare](https://lostcauseway.com/items/#jump_flare): Marks a spot that speeds FTL charge. Slot: Tool. Grants: Jump flare. Uses: 2. Price: 13 scrap.
+- [Lodestone](https://lostcauseway.com/items/#lodestone): Teleports to any room in range. Slot: Tool. Grants: Lodestone. Price: 23 scrap.
+- [Medic's satchel](https://lostcauseway.com/items/#medics_satchel): Heals an ally beside its holder. Slot: Tool. Grants: Field dressing. Price: 13 scrap.
+- [Medkit](https://lostcauseway.com/items/#medkit): Heals its holder. Slot: Tool. Grants: Heal. Uses: 2. Price: 8 scrap.
+- [Minefield pod](https://lostcauseway.com/items/#minefield_pod): Lays mines around your ship. Slot: Tool. Grants: Minefield pod. Uses: 1. Price: 13 scrap.
+- [Missile decoy](https://lostcauseway.com/items/#missile_decoy): Fools incoming missiles. Slot: Tool. Grants: Missile decoy. Uses: 2. Price: 15 scrap.
+- [Override spike](https://lostcauseway.com/items/#override_spike): A spike its holder drives into a ship's wiring to take it over fast: a dormant wreck or a ship with no crew of its own aboard is taken four times as fast while the holder stands aboard. Slot: Tool. Does: +300% speed taking over a wreck or a ship with no crew. Price: 13 scrap.
+- [Pack charge](https://lostcauseway.com/items/#pack_charge): Breaches rooms. Slot: Tool. Grants: Pack charge. Uses: 3. Price: 9 scrap.
+- [Plasma slick](https://lostcauseway.com/items/#plasma_slick): Leaves burning plasma behind you. Slot: Tool. Grants: Plasma slick. Uses: 2. Price: 15 scrap.
+- [Prize bounty](https://lostcauseway.com/items/#prize_bounty): The company captain's own bounty: every fight pays more scrap while it is carried. Slot: Tool. Does: fights pay +25% scrap. Price: 40 scrap.
+- [Pry bar](https://lostcauseway.com/items/#pry_bar): Breaks doors down faster. Slot: Tool. Does: +100% door breaking speed. Price: 8 scrap.
+- [Purge flask](https://lostcauseway.com/items/#purge_flask): Clears gas, cures the room. Slot: Tool. Grants: Purge flask. Uses: 3. Price: 10 scrap.
+- [Quay line](https://lostcauseway.com/items/#quay_line): Brings one boarder home a fight. Slot: Tool. Grants: Quay line. Price: 40 scrap.
+- [Repair kit](https://lostcauseway.com/items/#repair_kit): Faster repairs. Slot: Tool. Does: +50% repair speed. Price: 15 scrap.
+- [Shield projector](https://lostcauseway.com/items/#shield_projector): Places a ward that blocks shots. Slot: Tool. Grants: Shield projector. Uses: 2. Price: 10 scrap.
+- [Slipstream](https://lostcauseway.com/items/#slipstream): Lays a current in space. Slot: Tool. Grants: Slipstream. Uses: 2. Price: 15 scrap.
+- [Smoke canister](https://lostcauseway.com/items/#smoke_canister): Hides a room in smoke. Slot: Tool. Grants: Smoke screen. Uses: 2. Price: 6 scrap.
+- [Snare field](https://lostcauseway.com/items/#snare_field): Throws drag lines that slow ships. Slot: Tool. Grants: Snare field. Uses: 2. Price: 18 scrap.
+- [Splice kit](https://lostcauseway.com/items/#splice_kit): Mends a system fast. Slot: Tool. Grants: Splice kit. Uses: 2. Price: 14 scrap.
+- [Stim shot](https://lostcauseway.com/items/#stim_shot): A short burst of damage and speed. Slot: Tool. Grants: Stim shot. Uses: 1. Price: 8 scrap.
+- [Stun grenade](https://lostcauseway.com/items/#stun_grenade): Hurts and stuns a room. Slot: Tool. Grants: Stun grenade. Uses: 2. Price: 5 scrap.
+- [Tangle canister](https://lostcauseway.com/items/#tangle_canister): Slows a room. Slot: Tool. Grants: Tangle canister. Uses: 2. Price: 6 scrap.
+- [Toxin grenade](https://lostcauseway.com/items/#toxin_grenade): Hurts and poisons a room. Slot: Tool. Grants: Toxin grenade. Uses: 2. Price: 5 scrap.
+- [Trip mine](https://lostcauseway.com/items/#trip_mine): Plants a mine on a tile. Slot: Tool. Grants: Trip mine. Uses: 2. Price: 8 scrap.
+- [Wrecking charge](https://lostcauseway.com/items/#wrecking_charge): Breaks a room's system. Slot: Tool. Grants: Wrecking charge. Uses: 2. Price: 14 scrap.
+
+## Psychic
+
+- [Change of heart](https://lostcauseway.com/items/#change_of_heart): Spell: turns an enemy to your side. Slot: Psychic. Grants: Change of heart. Price: 60 scrap.
+- [Clean slate](https://lostcauseway.com/items/#clean_slate): Spell: cures all your crew. Slot: Psychic. Grants: Clean slate. Price: 35 scrap.
+- [Cold feet](https://lostcauseway.com/items/#cold_feet): Spell: a room's enemies run. Slot: Psychic. Grants: Cold feet. Price: 45 scrap.
+- [Cold nail](https://lostcauseway.com/items/#cold_nail): Spell: 1 hull damage. Slot: Psychic. Grants: Cold nail. Price: 40 scrap.
+- [Creeping rust](https://lostcauseway.com/items/#creeping_rust): Spell: breaks and rusts a system. Slot: Psychic. Grants: Creeping rust. Price: 50 scrap.
+- [Dragnet](https://lostcauseway.com/items/#dragnet): Spell: pulls a room's crew, friend or foe, to the caster. Slot: Psychic. Grants: Dragnet. Price: 60 scrap.
+- [Ebb](https://lostcauseway.com/items/#ebb): Spell: pushes a ship away. Slot: Psychic. Grants: Ebb. Price: 30 scrap.
+- [Foxfire](https://lostcauseway.com/items/#foxfire): Spell: sets a room on fire. Slot: Psychic. Grants: Foxfire. Price: 55 scrap.
+- [Ill wish](https://lostcauseway.com/items/#ill_wish): Spell: curses a room's enemies. Slot: Psychic. Grants: Ill wish. Price: 30 scrap.
+- [Long wail](https://lostcauseway.com/items/#long_wail): Spell: stuns a room's enemies. Slot: Psychic. Grants: Long wail. Price: 40 scrap.
+- [Marching song](https://lostcauseway.com/items/#marching_song): Spell: all your crew hit harder. Slot: Psychic. Grants: Marching song. Price: 45 scrap.
+- [Mend](https://lostcauseway.com/items/#mend): Spell: heals an ally. Slot: Psychic. Grants: Mend. Price: 40 scrap.
+- [Second self](https://lostcauseway.com/items/#second_self): Spell: a double of the caster. Slot: Psychic. Grants: Second self. Price: 55 scrap.
+- [Spirit road](https://lostcauseway.com/items/#spirit_road): Spell: teleport into an enemy room. Slot: Psychic. Grants: Spirit road. Price: 60 scrap.
+- [Thick skin](https://lostcauseway.com/items/#thick_skin): Spell: your crew take half damage. Slot: Psychic. Grants: Thick skin. Price: 40 scrap.
+- [Thought lash](https://lostcauseway.com/items/#thought_lash): Spell: hurts a room's enemy crew. Slot: Psychic. Grants: Thought lash. Price: 40 scrap.
+- [Tide](https://lostcauseway.com/items/#tide): Spell: pulls a ship closer. Slot: Psychic. Grants: Tide. Price: 30 scrap.
+- [Undertow](https://lostcauseway.com/items/#undertow): Spell: slows a room's enemies. Slot: Psychic. Grants: Undertow. Price: 25 scrap.
+
+## Headgear
+
+- [Bellows hood](https://lostcauseway.com/items/#bellows_hood): A little more health and half the harm of bad air, and its wearer mends half again as fast in a room short of air. Slot: Headgear. Does: +5 health, +50% suffocation resistance, +50% repair speed where the air is below 50%. Price: 12 scrap.
+- [Charmed cap](https://lostcauseway.com/items/#charmed_cap): A little more health, and once each fight a blow that would kill its wearer leaves them standing on their last breath. Slot: Headgear. Does: +5 health, +1 killing blow survived each fight. Price: 15 scrap.
+- [Combat helmet](https://lostcauseway.com/items/#combat_helmet): Headgear that adds health. Slot: Headgear. Does: +15 health. Price: 10 scrap.
+- [Crash helmet](https://lostcauseway.com/items/#crash_helmet): More health, and every stun on its wearer, from a ram, a grenade or a blow, wears off in half the time. Slot: Headgear. Does: +10 health, -50% stun time. Price: 10 scrap.
+- [Doorbreaker helm](https://lostcauseway.com/items/#doorbreaker_helm): More health, and its wearer breaks down shut doors much faster aboard another ship. Slot: Headgear. Does: +10 health, +75% door breaking speed. Price: 12 scrap.
+- [Dread mask](https://lostcauseway.com/items/#dread_mask): A little more health, and every enemy fighting in its wearer's room hits softer. Slot: Headgear. Does: +5 health, +1 DPS off each enemy in the room. Price: 15 scrap.
+- [Drive loupe](https://lostcauseway.com/items/#drive_loupe): A little more health and speed, and the FTL drive charges faster while its wearer mans the Engines. Slot: Headgear. Does: +5 health, +15% move speed, +15% FTL charge speed while manning Engines. Price: 15 scrap.
+- [Drone headset](https://lostcauseway.com/items/#drone_headset): A little more health. Slot: Headgear. Does: +5 health, +20% drone launch speed while manning the Drone bay, +1 health for outside drones launched while manning the Drone bay, +5 health for inside drones launched while manning the Drone bay. Price: 15 scrap.
+- [Encore crown](https://lostcauseway.com/items/#encore_crown): Each of its wearer's abilities that has a set number of uses at a beacon gets one more. Slot: Headgear. Does: +1 use a beacon for each ability with limited uses. Price: 30 scrap.
+- [Fencing mask](https://lostcauseway.com/items/#fencing_mask): A little more health, and an enemy who is alone against its wearer does 2 less damage a second. Slot: Headgear. Does: +5 health, +2 damage cut against a lone foe. Price: 14 scrap.
+- [Filter hood](https://lostcauseway.com/items/#filter_hood): A little more health, and resists half the harm poison does. Slot: Headgear. Does: +50% poison resistance, +5 health. Price: 8 scrap.
+- [Focus circlet](https://lostcauseway.com/items/#focus_circlet): A little more health, and its wearer's abilities cool down faster. Slot: Headgear. Does: +5 health, +20% ability cooldown speed. Price: 18 scrap.
+- [Foreman's cap](https://lostcauseway.com/items/#foremans_cap): More health, and the bonus of any station its wearer mans is half as large again. Slot: Headgear. Does: +8 health, +50% bonus of any station manned. Price: 20 scrap.
+- [Gas mask](https://lostcauseway.com/items/#gas_mask): Immune to poison. Slot: Headgear. Price: 8 scrap.
+- [Gunner's sight](https://lostcauseway.com/items/#gunners_sight): A little more health and damage, and the weapons charge faster while the wearer mans them. Slot: Headgear. Does: +20% weapon charge speed while manning Weapons, +5 health, +1 DPS. Price: 15 scrap.
+- [Helm visor](https://lostcauseway.com/items/#helm_visor): More health, and the ship dodges more while the wearer pilots it. Slot: Headgear. Does: +10 evasion while piloting, +8 health. Price: 15 scrap.
+- [Howling mask](https://lostcauseway.com/items/#howling_mask): A kill scares the rest of the room. Slot: Headgear. Does: +5 health. Price: 20 scrap.
+- [Iron mask](https://lostcauseway.com/items/#iron_mask): A lot more health for a helmet, but its wearer learns more slowly. Slot: Headgear. Does: +20 health, -15% skill speed. Price: 13 scrap.
+- [Lead-lined cap](https://lostcauseway.com/items/#lead_lined_cap): A little more health, and fear, curses and mind control hold its wearer half as long. Slot: Headgear. Does: +5 health, -50% fear time, -50% curse time, -50% mind control time. Price: 14 scrap.
+- [Officer's cap](https://lostcauseway.com/items/#officers_cap): A little more health, and every friend fighting in its wearer's room hits harder. Slot: Headgear. Does: +5 health, +1 DPS to each friend in the room. Price: 15 scrap.
+- [Orderly's cap](https://lostcauseway.com/items/#orderlys_cap): More health, and every heal its wearer gives or takes, the Medbay's too, mends more. Slot: Headgear. Does: +8 health, +25% healing given, +25% healing taken. Price: 13 scrap.
+- [Paymaster's hat](https://lostcauseway.com/items/#paymasters_hat): Every fight you win pays a tenth more scrap while a crew member wears it. Slot: Headgear. Does: fights pay +10% scrap. Price: 20 scrap.
+- [Red headband](https://lostcauseway.com/items/#red_headband): Its wearer hits much harder, with 10 less health. Slot: Headgear. Does: +3 DPS, -10 health. Price: 10 scrap.
+- [Safecracker's loupe](https://lostcauseway.com/items/#safecrackers_loupe): A little more health, and its wearer sabotages a Vault twice as fast. Slot: Headgear. Does: +5 health, +100% sabotage speed in the Vault. Price: 12 scrap.
+- [Sergeant's hat](https://lostcauseway.com/items/#sergeants_hat): Halves the harm your crew take. Slot: Headgear. Does: +5 health. Grants: Brace. Price: 22 scrap.
+- [Shield tuner](https://lostcauseway.com/items/#shield_tuner): A little more health, it cuts the damage of every blow its wearer takes, and the shields recharge faster while the wearer mans them. Slot: Headgear. Does: +10% shield recharge speed while manning either shield, +5 health, +1 damage cut. Price: 15 scrap.
+- [Sounding headset](https://lostcauseway.com/items/#sounding_headset): A little more health, faster learning, and its ship's shots stray less while its wearer mans the Scanner. Slot: Headgear. Does: +5 health, +15% skill speed, +5% off its ship's shot stray while manning the Scanner. Price: 15 scrap.
+- [Thermal goggles](https://lostcauseway.com/items/#thermal_goggles): A little more health. Slot: Headgear. Does: +1 sight of hidden crew in the room, +5 health. Price: 15 scrap.
+- [Tracker's monocle](https://lostcauseway.com/items/#trackers_monocle): A little more health, faster sabotage, and the turret guns hit harder while its wearer mans them. Slot: Headgear. Does: +5 health, +25% sabotage speed, +15% turret gun tracking while manning them. Price: 15 scrap.
+- [Tutor's cap](https://lostcauseway.com/items/#tutors_cap): A little more health, and the other crew in its wearer's room learn every skill a quarter faster. Slot: Headgear. Does: +5 health, crew in the same room learn +25% faster. Price: 12 scrap.
+- [Veteran's cap](https://lostcauseway.com/items/#veterans_cap): Health that grows with the fights its wearer has been through in the run. Slot: Headgear. Does: +2 health per 3 fights (up to +12). Price: 10 scrap.
+- [Welder's visor](https://lostcauseway.com/items/#welders_visor): A little more health, faster repairs and some fire resistance. Slot: Headgear. Does: +25% repair speed, +25% fire resistance, +5 health. Price: 10 scrap.
+
+## Abilities
+
+- [Answering note](https://lostcauseway.com/items/#abilities-answering_note): Once a fight, stuns every enemy crew member aboard its user's ship for 6 s, wherever they stand. Targets: Own ship. Reach: self. Uses: 1.
+- [Brace](https://lostcauseway.com/items/#abilities-brace): Each of your crew in its user's room, the user too, loses half the HP they would to any harm for 10 s. Targets: Own room. Reach: same room. Recharge: 45 s.
+- [Breaching charge](https://lostcauseway.com/items/#abilities-breaching_charge): Blows two hull breaches in the room the user stands in, or as many as the room has whole cells for. Targets: Own room. Reach: same room. Uses: 2.
+- [Breakwater](https://lostcauseway.com/items/#abilities-breakwater): Thrown from an airlock to a point on the radar up to 2.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Chaff cloud](https://lostcauseway.com/items/#abilities-chaff_cloud): Thrown from an airlock to a point up to 1.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Change of heart](https://lostcauseway.com/items/#abilities-change_of_heart): 3 s of casting, then a psychic bolt at any room within 2.5k. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 40 s. Charging: 3 s.
+- [Clean slate](https://lostcauseway.com/items/#abilities-clean_slate): Lifts every stun, slow, curse, poison and fear from all your crew, aboard whichever ship each stands on. Targets: Home crew. Reach: self. Recharge: 30 s.
+- [Cold feet](https://lostcauseway.com/items/#abilities-cold_feet): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 40 s.
+- [Cold nail](https://lostcauseway.com/items/#abilities-cold_nail): 8 s of casting, then a psychic bolt at a room of any ship within 2.5k. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s. Charging: 8 s.
+- [Cortex shunt](https://lostcauseway.com/items/#abilities-shunted_thought_lash): Fires a psychic bolt at any room within 2.5k, on any ship, after 5 s of casting. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s. Charging: 5 s.
+- [Creeping rust](https://lostcauseway.com/items/#abilities-creeping_rust): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 40 s.
+- [Curfew](https://lostcauseway.com/items/#abilities-curfew): For 15 s, every enemy aboard its user's ship at the time walks half as fast and breaks doors a third as fast. Targets: Own ship. Reach: self. Recharge: 45 s.
+- [Decoy emitter](https://lostcauseway.com/items/#abilities-decoy_emitter): Leaves a decoy on its user's tile after 2 s. Targets: Self. Reach: own empty cell. Charging: 2 s.
+- [Door seal](https://lostcauseway.com/items/#abilities-door_seal): Welds shut every door between its user's room and the rooms beside it for 30 s, after 2 s of work. Targets: Own room. Reach: same room. Charging: 2 s.
+- [Dragnet](https://lostcauseway.com/items/#abilities-dragnet): Fires a bolt at a room of any ship within 1.2k, the caster's own included. Targets: Any room in range. Reach: ≤ 1.2 km. Recharge: 40 s. Charging: 5 s.
+- [Ebb](https://lostcauseway.com/items/#abilities-ebb): A bolt cast at a room of a ship up to 2.5k away. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s.
+- [Extinguisher](https://lostcauseway.com/items/#abilities-extinguisher): Puts out every fire in its user's room after 1 s of spraying. Targets: Own room. Reach: same room. Charging: 1 s.
+- [Extraction beacon](https://lostcauseway.com/items/#abilities-extraction_beacon): Brings its user home to their own ship from wherever they are. Targets: Self. Reach: self. Uses: 1.
+- [Field dressing](https://lostcauseway.com/items/#abilities-field_dressing): Heals one of your crew by 15 HP. Targets: Ally. Reach: contact. Recharge: 20 s. Uses: 2.
+- [First through](https://lostcauseway.com/items/#abilities-first_through): Can be used only aboard an enemy ship. Targets: Own ship. Reach: self. Recharge: 45 s.
+- [Foxfire](https://lostcauseway.com/items/#abilities-foxfire): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 34 s.
+- [Fuel siphon](https://lostcauseway.com/items/#abilities-fuel_siphon): Thrown from an airlock at an enemy ship up to 0.6k away. Targets: Point. Reach: an airlock. Uses: 1. Charging: 1 s.
+- [Gas bloom](https://lostcauseway.com/items/#abilities-gas_bloom): A psychic breath that fills its user's room with poison gas, as much as the room can hold, the moment it is cast. Targets: Own room. Reach: same room. Uses: 1.
+- [Gold stim](https://lostcauseway.com/items/#abilities-gold_stim): For 15 s its user deals 6 more damage a second and moves twice as fast, while losing health. Targets: Self. Reach: self. Recharge: 30 s. Uses: 3.
+- [Grapple line](https://lostcauseway.com/items/#abilities-grapple_line): Fired from an airlock at a point up to 1.2k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Grav anchor](https://lostcauseway.com/items/#abilities-grav_anchor): Thrown from an airlock to a point up to 2.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Grenade gun](https://lostcauseway.com/items/#abilities-grenade_gun_shot): A grenade that goes off the moment it is fired, dealing 8 damage to everyone standing in its user's room: enemies, friends and the user. Targets: Own room. Reach: same room. Recharge: 30 s.
+- [Haven pod](https://lostcauseway.com/items/#abilities-haven_pod): Thrown from an airlock to a point up to 2.0k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Heal](https://lostcauseway.com/items/#abilities-medkit_heal): Heals its user by 40 HP at once. Targets: Self. Reach: self.
+- [Held ward](https://lostcauseway.com/items/#abilities-held_ward): Raises a round shield on the caster's own ship, reaching 3 tiles from them, that destroys the next 2 projectiles to fly into it. Targets: Self. Reach: self. Recharge: 30 s.
+- [Ill wish](https://lostcauseway.com/items/#abilities-ill_wish): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s.
+- [Incendiary flare](https://lostcauseway.com/items/#abilities-incendiary_flare): Sets its user's room on fire. Targets: Own room. Reach: same room.
+- [Ion flare](https://lostcauseway.com/items/#abilities-ion_flare): Thrown from an airlock to a point up to 2.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Jammer buoy](https://lostcauseway.com/items/#abilities-jammer_buoy): Thrown from an airlock to a point up to 2.0k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Jump flare](https://lostcauseway.com/items/#abilities-jump_flare): Thrown from an airlock to a point up to 1.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Lay smoke](https://lostcauseway.com/items/#abilities-lay_smoke): Raises a cloud reaching 0.7k round its user's ship for 10 s. Targets: Self. Reach: self. Recharge: 45 s.
+- [Lodestone](https://lostcauseway.com/items/#abilities-lodestone): Fires a bolt into any room within 1.2k, on either ship, and its user rides it there: they vanish as it leaves and step out where it lands. Targets: Any room in range. Reach: ≤ 1.2 km. Recharge: 14 s.
+- [Long wail](https://lostcauseway.com/items/#abilities-long_wail): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 40 s. Charging: 1 s.
+- [Marching song](https://lostcauseway.com/items/#abilities-marching_song): All your crew do 2 more damage a second for 10 s, aboard whichever ship each stands on. Targets: Home crew. Reach: self. Recharge: 30 s. Uses: 2.
+- [Mend](https://lostcauseway.com/items/#abilities-mend): Heals one of your crew by 25 HP after 4 s of casting, aboard your ship or on another within 2.5k: a green bolt flies from the caster to the tile they stand on and heals them as it lands. Targets: Ally. Reach: ≤ 2.5 km. Recharge: 20 s. Uses: 2. Charging: 4 s.
+- [Mending hum](https://lostcauseway.com/items/#abilities-mending_hum): Once a fight, heals every living crew member whose home is its user's ship by 12 HP, wherever they stand. Targets: Home crew. Reach: self. Uses: 1.
+- [Minefield pod](https://lostcauseway.com/items/#abilities-minefield_pod): After 3 s of work at an airlock, lays 3 mines around your ship. Targets: Self. Reach: an airlock. Charging: 3 s.
+- [Missile decoy](https://lostcauseway.com/items/#abilities-missile_decoy): Thrown from an airlock to a point up to 1.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Pack charge](https://lostcauseway.com/items/#abilities-pack_charge): Blows three hull breaches in the room its user stands in, or as many as the room has whole cells for. Targets: Own room. Reach: same room. Uses: 3.
+- [Phase cloak](https://lostcauseway.com/items/#abilities-phase_cloak): Once a fight, hides its user for 15 s from anyone not on their own tile. Targets: Self. Reach: self. Uses: 1.
+- [Plasma slick](https://lostcauseway.com/items/#abilities-plasma_slick): Vents a band of burning plasma 1.5k long behind your ship, along the way it came, for 25 s. Targets: Self. Reach: an airlock. Charging: 1 s.
+- [Purge flask](https://lostcauseway.com/items/#abilities-purge_flask): Clears all the gas from its user's room and lifts every harmful effect from your crew standing there, the user too. Targets: Own room. Reach: same room. Uses: 3.
+- [Quay line](https://lostcauseway.com/items/#abilities-quay_line): Once a fight, hauls one crew member of yours home from an enemy ship within 3k. Targets: Ally. Reach: ≤ 3 km. Uses: 1.
+- [Rally](https://lostcauseway.com/items/#abilities-rally): Within 5 s of a death, gets the last crewmate of its user's ship to die back on their feet where they fell, with a quarter of their HP, on any ship. Targets: Fallen. Reach: self. Recharge: 30 s.
+- [Recall tether](https://lostcauseway.com/items/#abilities-recall_tether): Once a fight, carries its wearer home from an enemy ship by itself the moment their health falls below a quarter. Targets: Self. Reach: self. Uses: 1.
+- [Second self](https://lostcauseway.com/items/#abilities-second_self): A double of the caster appears beside them at once, or on the nearest free tile, on any ship they stand aboard: 15 HP and 3 damage a second, with no items and no abilities. Targets: Self. Reach: self. Recharge: 60 s.
+- [Shield projector](https://lostcauseway.com/items/#abilities-shield_projector): Sets a round ward down on the holder's tile, on their own ship, reaching 3 tiles, that destroys the next 2 projectiles to fly into it. Targets: Self. Reach: self. Recharge: 30 s.
+- [Shock lance](https://lostcauseway.com/items/#abilities-shock_lance_strike): A shock that deals 15 damage to the one enemy its user is fighting. Targets: Foe. Reach: same room. Recharge: 30 s.
+- [Slipstream](https://lostcauseway.com/items/#abilities-slipstream): Lays a current from your ship to a point up to 3.0k away, flowing toward the point, for 20 s. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Smoke screen](https://lostcauseway.com/items/#abilities-smoke_screen): Fills its user's room with smoke: everyone standing there is hidden for 15 s from anyone not on their tile. Targets: Own room. Reach: same room. Uses: 2.
+- [Snare field](https://lostcauseway.com/items/#abilities-snare_field): Thrown from an airlock to a point up to 2.5k away. Targets: Point. Reach: an airlock. Charging: 1 s.
+- [Spirit road](https://lostcauseway.com/items/#abilities-spirit_road): The caster fires a bolt at a room of an enemy ship within 1.2k and rides it there, with no sled and no regard for shields: they vanish as it leaves and step out where it lands, unhurt. Targets: Enemy room. Reach: ≤ 1.2 km. Recharge: 30 s.
+- [Splice kit](https://lostcauseway.com/items/#abilities-splice_kit): After 2 s of work, mends 2 bars of the system in the room its user stands in. Targets: Own room. Reach: same room. Uses: 2. Charging: 2 s.
+- [Stand fast](https://lostcauseway.com/items/#abilities-stand_fast): For 15 s, shots that land in the room its user stands in break nothing there, and crew of their side in it take half the harm. Targets: Self. Reach: self. Recharge: 45 s.
+- [Stim shot](https://lostcauseway.com/items/#abilities-stim_shot): For a short time its user hits harder and moves faster, at a cost in health. Targets: Self. Reach: self. Uses: 1.
+- [Stun grenade](https://lostcauseway.com/items/#abilities-stun_grenade): Goes off 2.5 s after it is thrown, dealing 5 damage to everyone then standing in its user's room and stunning them for 3 s, friends included. Targets: Own room. Reach: same room. Uses: 2.
+- [Tangle canister](https://lostcauseway.com/items/#abilities-tangle_canister): Goes off 2.5 s after it is thrown and slows everyone then in its user's room to half speed for 5 s, friends included. Targets: Own room. Reach: same room.
+- [Thick skin](https://lostcauseway.com/items/#abilities-thick_skin): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s.
+- [Thought lash](https://lostcauseway.com/items/#abilities-thought_lash): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s.
+- [Tide](https://lostcauseway.com/items/#abilities-tide): A bolt cast at a room of a ship up to 2.5k away. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 30 s.
+- [Toxin grenade](https://lostcauseway.com/items/#abilities-toxin_grenade): Goes off 2.5 s after it is thrown, dealing 5 damage to everyone then standing in its user's room and filling it with poison gas. Targets: Own room. Reach: same room. Uses: 2.
+- [Trip mine](https://lostcauseway.com/items/#abilities-trip_mine): After 2 s of work, leaves a mine on its user's tile. Targets: Self. Reach: own empty cell. Charging: 2 s.
+- [Undertow](https://lostcauseway.com/items/#abilities-undertow): Fires a psychic bolt at any room within 2.5k, on any ship, your own included. Targets: Any room in range. Reach: ≤ 2.5 km. Recharge: 20 s.
+- [Wind the clock](https://lostcauseway.com/items/#abilities-wind_the_clock): Mends one bar of every damaged system of the ship its user is aboard. Targets: Own ship. Reach: self. Recharge: 45 s.
+- [Wrecking charge](https://lostcauseway.com/items/#abilities-wrecking_charge): Goes off 2.5 s after it is set and breaks 2 bars of the system in the room its user stands in, on whatever ship that is. Targets: Own room. Reach: same room. Uses: 2.

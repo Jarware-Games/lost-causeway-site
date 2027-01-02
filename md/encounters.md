@@ -1,0 +1,146 @@
+# Encounters
+
+> Every fight you can meet, by the sector it first turns up in.
+
+Page: https://lostcauseway.com/encounters/
+
+- [Asteroid raiders](https://lostcauseway.com/encounters/asteroid_raiders/): Against Bailiff.
+- [Ballast fight](https://lostcauseway.com/encounters/ballast_fight/): Against Ballast and Guarantor.
+- [Banner blazon fight](https://lostcauseway.com/encounters/banner_blazon_fight/): Against Tempest.
+- [Barbican fight](https://lostcauseway.com/encounters/barbican_fight/): Against Portcullis and Barbican.
+- [Barge assault](https://lostcauseway.com/encounters/barge_assault/): Against Escalade.
+- [Bastion citadel](https://lostcauseway.com/encounters/bastion_citadel/): Against Donjon.
+- [Bastion lone picket](https://lostcauseway.com/encounters/bastion_lone_picket/): Against Barbican.
+- [Bastion patrol](https://lostcauseway.com/encounters/bastion_patrol/): Against Barbican and Loophole.
+- [Bastion siege](https://lostcauseway.com/encounters/bastion_siege/): Against Donjon.
+- [Bastion skirmish](https://lostcauseway.com/encounters/bastion_skirmish/): Against Loophole.
+- [Bastion sortie](https://lostcauseway.com/encounters/bastion_sortie/): Against Donjon and Barbican.
+- [Bastion wall](https://lostcauseway.com/encounters/bastion_wall/): Against Barbican.
+- [Belt crossing](https://lostcauseway.com/encounters/belt_crossing/): Against Bailiff.
+- [Blockade run](https://lostcauseway.com/encounters/blockade_run/): Against Consensus and Checkpoint.
+- [Boarding cruiser](https://lostcauseway.com/encounters/boarding_cruiser/): Against Confiscator.
+- [Boarding escort](https://lostcauseway.com/encounters/boarding_escort/): Against Impounder, Bailiff and Summons.
+- [Boarding party](https://lostcauseway.com/encounters/boarding_party/): Against Impounder.
+- [Bone garden salvage](https://lostcauseway.com/encounters/bone_garden_salvage/): Against Summons.
+- [Breach run](https://lostcauseway.com/encounters/breach_run/): Against Gatecrasher.
+- [Breaker scouts](https://lostcauseway.com/encounters/breaker_scouts/): Against Jemmy.
+- [Breaker siege line](https://lostcauseway.com/encounters/breaker_siege_line/): Against Trebuchet.
+- [Broken arch salvage](https://lostcauseway.com/encounters/broken_arch_salvage/): Against Gatecrasher and Jemmy.
+- [Buoy race](https://lostcauseway.com/encounters/buoy_race/)
+- [Cache relay](https://lostcauseway.com/encounters/cache_relay/): Against Summons.
+- [Carrier escort](https://lostcauseway.com/encounters/carrier_escort/): Against Postmaster and Checkpoint.
+- [Clemency fight](https://lostcauseway.com/encounters/clemency_fight/): Against Clemency.
+- [Company boarding](https://lostcauseway.com/encounters/company_boarding/): Against Routier and Retainer.
+- [Company patrol](https://lostcauseway.com/encounters/company_patrol/): Against Retainer.
+- [Company warband](https://lostcauseway.com/encounters/company_warband/): Against Cavalcade and Routier.
+- [Concordance couriers](https://lostcauseway.com/encounters/concordance_couriers/): Against Legate.
+- [Concordance legation](https://lostcauseway.com/encounters/concordance_legation/): Against Hegemon and Legate.
+- [Concordance vanguard](https://lostcauseway.com/encounters/concordance_vanguard/): Against Hegemon.
+- [Convoy desperate](https://lostcauseway.com/encounters/convoy_desperate/): Against Cistern.
+- [Convoy escort](https://lostcauseway.com/encounters/convoy_escort/): Against Bailiff.
+- [Convoy outriders](https://lostcauseway.com/encounters/convoy_outriders/): Against Pacer.
+- [Convoy rescue](https://lostcauseway.com/encounters/convoy_rescue/): Against Bailiff and Summons.
+- [Convoy screen](https://lostcauseway.com/encounters/convoy_screen/): Against Cistern and Drover.
+- [Convoy wrecks](https://lostcauseway.com/encounters/convoy_wrecks/): Against Bailiff and Summons.
+- [Corollary fight](https://lostcauseway.com/encounters/corollary_fight/): Against Corollary and Demarche.
+- [Crown court](https://lostcauseway.com/encounters/crown_court/): Against Royal Assent and Equerry.
+- [Crown guard](https://lostcauseway.com/encounters/crown_guard/): Against Royal Assent.
+- [Crown patrol](https://lostcauseway.com/encounters/crown_patrol/): Against Equerry.
+- [Crown regency fight](https://lostcauseway.com/encounters/crown_regency_fight/): Against Regency.
+- [Crown writ](https://lostcauseway.com/encounters/crown_writ/): Against Royal Assent.
+- [Cruiser ambush](https://lostcauseway.com/encounters/cruiser_ambush/): Against Consensus.
+- [Cruiser line](https://lostcauseway.com/encounters/cruiser_line/): Against Consensus and Demarche.
+- [Cruiser squadron](https://lostcauseway.com/encounters/cruiser_squadron/): Against Consensus, Demarche and Freshet.
+- [Derelict drift](https://lostcauseway.com/encounters/derelict_drift/): Against Impounder, Bailiff and Summons.
+- [Directorate post](https://lostcauseway.com/encounters/directorate_post/): Against Postmaster and Summons.
+- [Directorate seizure](https://lostcauseway.com/encounters/directorate_seizure/): Against Impounder, Assessor and Checkpoint.
+- [Disorganized fleet](https://lostcauseway.com/encounters/disorganized_fleet/): Against Augur, Assessor, Demarche and Bailiff.
+- [Drone drift](https://lostcauseway.com/encounters/drone_drift/): Against Bailiff.
+- [Drone race](https://lostcauseway.com/encounters/drone_race/)
+- [Falling freighter](https://lostcauseway.com/encounters/falling_freighter/)
+- [Feast guests](https://lostcauseway.com/encounters/feast_guests/)
+- [Flagship](https://lostcauseway.com/encounters/flagship/): Against Empyrean and Vesper.
+- [Flagship wreck](https://lostcauseway.com/encounters/flagship_wreck/): Against Arbiter.
+- [Flare salvage](https://lostcauseway.com/encounters/flare_salvage/)
+- [Fleet battle](https://lostcauseway.com/encounters/fleet_battle/): Against Royal Assent, Equerry, Carrion and Gnasher.
+- [Fuel cache watch](https://lostcauseway.com/encounters/fuel_cache_watch/): Against Assessor.
+- [Gatebreaker crew](https://lostcauseway.com/encounters/gatebreaker_crew/): Against Escalade and Jemmy.
+- [Gatebreaker horde](https://lostcauseway.com/encounters/gatebreaker_horde/): Against Escalade and Gatecrasher.
+- [Ghul pack](https://lostcauseway.com/encounters/ghul_pack/): Against Carrion and Maggot.
+- [Ghul plague charge](https://lostcauseway.com/encounters/ghul_plague_charge/): Against Plague Hulk and Gnasher.
+- [Ghul scavengers](https://lostcauseway.com/encounters/ghul_scavengers/): Against Maggot.
+- [Ghul swarm](https://lostcauseway.com/encounters/ghul_swarm/): Against Plague Hulk and Carrion.
+- [Gleaner fight](https://lostcauseway.com/encounters/gleaner_fight/): Against Gleaner and Gnasher.
+- [Gnasher charge](https://lostcauseway.com/encounters/gnasher_charge/): Against Gnasher.
+- [Gunboat swarm](https://lostcauseway.com/encounters/gunboat_swarm/): Against Assessor.
+- [Halyard fight](https://lostcauseway.com/encounters/halyard_fight/): Against Halyard and Colour Bearer.
+- [Held bulkheads](https://lostcauseway.com/encounters/held_bulkheads/): Against Bailiff.
+- [Hulk race](https://lostcauseway.com/encounters/hulk_race/)
+- [Hunter pair](https://lostcauseway.com/encounters/hunter_pair/): Against Bailiff and Summons.
+- [Hunting party salvage](https://lostcauseway.com/encounters/hunting_party_salvage/): Against Bailiff.
+- [Impound relay](https://lostcauseway.com/encounters/impound_relay/): Against Summons.
+- [Interceptor hunt](https://lostcauseway.com/encounters/interceptor_hunt/): Against Summons.
+- [Ion squall](https://lostcauseway.com/encounters/ion_squall/): Against Bailiff.
+- [Jammer pen](https://lostcauseway.com/encounters/jammer_pen/): Against Bailiff.
+- [Keeper guests](https://lostcauseway.com/encounters/keeper_guests/)
+- [Lance duel](https://lostcauseway.com/encounters/lance_duel/): Against Demarche.
+- [Lane pen](https://lostcauseway.com/encounters/lane_pen/): Against Consensus and Demarche.
+- [Lantern choir](https://lostcauseway.com/encounters/lantern_choir/): Against Sanctum, Vesper and Augur.
+- [Lantern pair](https://lostcauseway.com/encounters/lantern_pair/): Against Vesper and Augur.
+- [Lantern procession](https://lostcauseway.com/encounters/lantern_procession/): Against Sanctum, Vesper and Augur.
+- [Lantern rite](https://lostcauseway.com/encounters/lantern_rite/): Against Sanctum and Augur.
+- [Lantern vigil](https://lostcauseway.com/encounters/lantern_vigil/): Against Vesper and Augur.
+- [Lantern watch](https://lostcauseway.com/encounters/lantern_watch/): Against Sanctum, Vesper and Augur.
+- [League caravan](https://lostcauseway.com/encounters/league_caravan/): Against Consignment, Guarantor and Sower.
+- [League consignment](https://lostcauseway.com/encounters/league_consignment/): Against Consignment and Lighter.
+- [League guard](https://lostcauseway.com/encounters/league_guard/): Against Guarantor and Lighter.
+- [League lighters](https://lostcauseway.com/encounters/league_lighters/): Against Lighter.
+- [League toll](https://lostcauseway.com/encounters/league_toll/): Against Guarantor.
+- [Ledger fight](https://lostcauseway.com/encounters/ledger_fight/): Against Ledger and Summons.
+- [Listening post salvage](https://lostcauseway.com/encounters/listening_post_salvage/): Against Checkpoint.
+- [Lone ship](https://lostcauseway.com/encounters/lone_ship/): Against Bailiff.
+- [Mail ship raid](https://lostcauseway.com/encounters/mail_ship_raid/): Against Landsknecht.
+- [Mattock fight](https://lostcauseway.com/encounters/mattock_fight/): Against Mattock.
+- [Merchant convoy](https://lostcauseway.com/encounters/merchant_convoy/): Against Consignment and Guarantor.
+- [Mine lure](https://lostcauseway.com/encounters/mine_lure/): Against Consensus.
+- [Mined lane](https://lostcauseway.com/encounters/mined_lane/): Against Bailiff.
+- [Minefield ambush](https://lostcauseway.com/encounters/minefield_ambush/): Against Bailiff.
+- [Monitor watch](https://lostcauseway.com/encounters/monitor_watch/): Against Arbiter and Clarion.
+- [Nebula hunt](https://lostcauseway.com/encounters/nebula_hunt/): Against Summons.
+- [Picket line](https://lostcauseway.com/encounters/picket_line/): Against Checkpoint.
+- [Pilgrim escort](https://lostcauseway.com/encounters/pilgrim_escort/): Against Equerry.
+- [Plague drift](https://lostcauseway.com/encounters/plague_drift/): Against Plague Hulk.
+- [Planet shadow](https://lostcauseway.com/encounters/planet_shadow/): Against Bailiff and Summons.
+- [Powder trap](https://lostcauseway.com/encounters/powder_trap/): Against Bailiff.
+- [Pulsar thread](https://lostcauseway.com/encounters/pulsar_thread/)
+- [Race rematch](https://lostcauseway.com/encounters/race_rematch/)
+- [Raider pack](https://lostcauseway.com/encounters/raider_pack/): Against Bailiff.
+- [Raider patrol](https://lostcauseway.com/encounters/raider_patrol/): Against Bailiff.
+- [Reaver raid](https://lostcauseway.com/encounters/reaver_raid/): Against Carrion.
+- [Refugee blockade](https://lostcauseway.com/encounters/refugee_blockade/): Against Legate.
+- [Refugee escort](https://lostcauseway.com/encounters/refugee_escort/): Against Checkpoint.
+- [Relay outpost](https://lostcauseway.com/encounters/relay_outpost/): Against Swallowtail.
+- [Salvage drift](https://lostcauseway.com/encounters/salvage_drift/): Against Summons.
+- [Scout screen](https://lostcauseway.com/encounters/scout_screen/): Against Augur.
+- [Sentinel guard](https://lostcauseway.com/encounters/sentinel_guard/): Against Retinue.
+- [Sentry field](https://lostcauseway.com/encounters/sentry_field/): Against Consulate.
+- [Sleepless panopticon fight](https://lostcauseway.com/encounters/sleepless_panopticon_fight/): Against Panopticon and Lidless.
+- [Sleepless vigil](https://lostcauseway.com/encounters/sleepless_vigil/): Against Lidless and Watcher.
+- [Sleepless watch](https://lostcauseway.com/encounters/sleepless_watch/): Against Lidless.
+- [Station rescue](https://lostcauseway.com/encounters/station_rescue/): Against Bailiff and Assessor.
+- [Survey storm](https://lostcauseway.com/encounters/survey_storm/)
+- [Target range](https://lostcauseway.com/encounters/target_range/): Against Bailiff.
+- [Tender rescue](https://lostcauseway.com/encounters/tender_rescue/): Against Bailiff and Summons.
+- [Tithe guard](https://lostcauseway.com/encounters/tithe_guard/): Against Consensus and Checkpoint.
+- [Toll captain](https://lostcauseway.com/encounters/toll_captain/): Against Dirge.
+- [Tourney lists](https://lostcauseway.com/encounters/tourney_lists/)
+- [Two calls](https://lostcauseway.com/encounters/two_calls/)
+- [Venting rescue](https://lostcauseway.com/encounters/venting_rescue/): Against Bailiff.
+- [Wake cutters](https://lostcauseway.com/encounters/wake_cutters/): Against Keening.
+- [Wake hearse fight](https://lostcauseway.com/encounters/wake_hearse_fight/): Against Hearse and Dirge.
+- [Wake raid](https://lostcauseway.com/encounters/wake_raid/): Against Dirge and Keening.
+- [War rear guard](https://lostcauseway.com/encounters/war_rear_guard/): Against Bailiff and Summons.
+- [War sower](https://lostcauseway.com/encounters/war_sower/): Against Sower and Bailiff.
+- [War truce escort](https://lostcauseway.com/encounters/war_truce_escort/): Against Bailiff and Summons.
+- [Watched cache](https://lostcauseway.com/encounters/watched_cache/): Against Consulate.
+- [Wreck race](https://lostcauseway.com/encounters/wreck_race/): Against Carrion.
